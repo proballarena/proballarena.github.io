@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ProBall Arena</title>
-<meta name="description" content="ProBall Arena: hızlı, rekabetçi online futbol oyunu. Fast, competitive online football for iPhone.">
+<meta name="description" content="ProBall Arena: hızlı, rekabetçi online futbol oyunu. Fast, competitive online football for iPhone, iPad and Android.">
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:title" content="ProBall Arena">
@@ -54,8 +54,8 @@ header.bar .wrap { display: flex; align-items: center; justify-content: space-be
 .cta { display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 14px; background: linear-gradient(180deg, #ff5566, #d81f35); color: #fff; text-decoration: none; font-family: Teko, sans-serif; font-size: 28px; text-transform: uppercase; box-shadow: 0 8px 0 #7a0f1d, 0 14px 30px rgba(216, 31, 53, 0.45); }
 .stores { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 14px; }
 .stores .play img { display: block; height: 72px; width: auto; margin-left: -10px; }
-[data-lang="en"] .stores .play img.tr, [data-lang="tr"] .stores .play img.en { display: none; }
-.soon { display: block; color: var(--muted); font-size: 14px; }
+.stores .appstore img { display: block; height: 48px; width: auto; }
+[data-lang="en"] .stores a img.tr, [data-lang="tr"] .stores a img.en { display: none; }
 .hero .wrap > * { min-width: 0; }
 .hero-art { position: relative; justify-self: center; }
 .hero-art img { width: min(460px, 100%); filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6)); animation: float 5s ease-in-out infinite; }
@@ -128,7 +128,10 @@ footer a:hover { color: var(--gold); }
           <img class="tr" src="https://play.google.com/intl/tr/badges/static/images/badges/tr_badge_web_generic.png" alt="Google Play'den edinin">
           <img class="en" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
         </a>
-        <span class="soon"><span class="tr">App Store'da yakında</span><span class="en">Coming soon to the App Store</span></span>
+        <a class="appstore" href="https://apps.apple.com/app/id6821755400" target="_blank" rel="noopener">
+          <img class="tr" src="img/appstore-tr.svg" alt="App Store'dan indirin">
+          <img class="en" src="img/appstore-en.svg" alt="Download on the App Store">
+        </a>
       </div>
     </div>
     <div class="hero-art"><img src="img/hero.png" alt=""></div>
